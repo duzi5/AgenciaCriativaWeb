@@ -1,87 +1,121 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Agência Criativa Web</title>
-    <link rel="stylesheet" href="estilos.css">
-    <script src="script.js" defer></script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Agência Criativa Web</title>
+
+  <link rel="stylesheet" href="estilos.css" />
+  <script src="script.js" defer></script>
 </head>
+
 <body>
-    <main>
-        <section id="home">
-            <header class="header">
-                 <nav class="nav">
-    <button id="hamburger" class="hamburger" aria-label="Abrir menu">
-      ☰
-    </button>
 
-    <ul id="menu">
-      <li><a href="#services">Serviços</a></li>
-      <li><a href="#depoimentos">Depoimentos</a></li>
-      <li><a href="#contact">Contato</a></li>
-    </ul>
-  </nav>
-  <h1>Bem-vindo à Agência Criativa Web</h1>
+  <!-- HEADER -->
+  <header class="header">
+    <nav class="nav">
+      <div class="nav__logo">CW</div>
 
-  <picture>
-    <source media="(max-width: 480px)" srcset="cortada3.png">
-    <source media="(max-width: 768px)" srcset="cortada2.png">
-    <source media="(max-width: 1024px)" srcset="cortada1.png">
-    <img src="cortada1.png" alt="Logo CW">
-  </picture>
+      <button class="nav__toggle" aria-label="Abrir menu">
+        ☰
+      </button>
 
- 
-</header>
-        <main>
-            <h2>Nós transformamos suas ideias em realidade digital</h2>
-            <p>Na Agência Criativa Web, oferecemos soluções inovadoras de design e desenvolvimento web para ajudar sua empresa a se destacar online.</p>
-            <a href="#contact" class="btn-primary">Entre em Contato</a>
-        </main>
+      <ul class="nav__menu">
+        <li class="nav__item">
+          <a class="nav__link" href="#servicos">Serviços</a>
+        </li>
+        <li class="nav__item">
+          <a class="nav__link" href="#depoimentos">Depoimentos</a>
+        </li>
+        <li class="nav__item">
+          <a class="nav__link" href="#contato">Contato</a>
+        </li>
+      </ul>
+    </nav>
+
+    <h1 class="header__title">Bem-vindo à Agência Criativa Web</h1>
+
+    <picture class="header__logo">
+      <source media="(max-width: 480px)" srcset="cortada3.png">
+      <source media="(max-width: 768px)" srcset="cortada2.png">
+      <source media="(max-width: 1024px)" srcset="cortada1.png">
+      <img src="cortada1.png" alt="Logo CW">
+    </picture>
+  </header>
+
+  <!-- MAIN -->
+  <main class="main">
+
+    <section class="hero" id="home">
+      <h2 class="hero__title">
+        Nós transformamos suas ideias em realidade digital
+      </h2>
+      <p class="hero__text">
+        Oferecemos soluções inovadoras de design e desenvolvimento web
+        para ajudar sua empresa a se destacar online.
+      </p>
+      <a href="#contato" class="btn btn--primary">Entre em Contato</a>
     </section>
-    <section id="sobre-nos">
-        <h2>Sobre Nós</h2>
-        <p>Somos uma equipe de profissionais apaixonados por criar experiências digitais únicas. Com anos de experiência no mercado, estamos prontos para levar seu projeto ao próximo nível.</p>
+
+    <section class="about" id="sobre-nos">
+      <h2 class="about__title">Sobre Nós</h2>
+      <p class="about__text">
+        Somos uma equipe apaixonada por criar experiências digitais únicas.
+      </p>
     </section>
-    <section id="servicos">
-        <h2>Nossos Serviços</h2>
-        <ul>
-            <li>Design de Websites</li>
-            <li>Desenvolvimento Front-end e Back-end</li>
-            <li>Otimização para Motores de Busca (SEO)</li>
-            <li>Marketing Digital</li>
-            <li>Consultoria em UX/UI</li>
-        </ul>
-        </section>
-    <section id="depoimentos">
-        <h2>Depoimentos de Clientes</h2>
-        <blockquote>
-            <p>"A Agência Criativa Web transformou nossa presença online. O design do nosso site é incrível e recebemos muitos elogios dos nossos clientes!"</p>
-            <footer>- João Silva, CEO da Empresa X</footer>
-        </blockquote>
-        <blockquote>
-            <p>"Profissionais dedicados e criativos. Eles entenderam exatamente o que queríamos e entregaram um produto final que superou nossas expectativas."</p>
-            <footer>- Maria Oliveira, Fundadora da Startup Y</footer>
-        </blockquote>
-        </section> 
-    <section id="contato">
-        <h2>Contato</h2>
-        <form id="contact-form">
-            <label for="name">Nome:</label>
-            <input type="text" id="name" name="name" required>
 
-            <label for="email">Email:</label>
-            <input type="email" id="email" name="email" required>
+    <section class="services" id="servicos">
+      <h2 class="services__title">Nossos Serviços</h2>
+      <ul class="services__list">
+        <li class="services__item">Design de Websites</li>
+        <li class="services__item">Front-end e Back-end</li>
+        <li class="services__item">SEO</li>
+        <li class="services__item">Marketing Digital</li>
+        <li class="services__item">UX/UI</li>
+      </ul>
+    </section>
 
-            <label for="message">Mensagem:</label>
-            <textarea id="message" name="message" required></textarea>
+    <section class="testimonials" id="depoimentos">
+      <h2 class="testimonials__title">Depoimentos</h2>
 
-            <button type="submit" class="btn-primary">Enviar</button>
-        </form> 
-        </section>
-    <footer>
-        <p>&copy; 2024 Agência Criativa Web. Todos os direitos reservados</p>
-    </footer>
-    </main>
+      <blockquote class="testimonials__item">
+        <p>“O design do nosso site ficou incrível.”</p>
+        <footer>— João Silva</footer>
+      </blockquote>
+
+      <blockquote class="testimonials__item">
+        <p>“Superaram nossas expectativas.”</p>
+        <footer>— Maria Oliveira</footer>
+      </blockquote>
+    </section>
+
+    <section class="contact" id="contato">
+      <h2 class="contact__title">Contato</h2>
+
+      <form class="contact__form">
+        <label class="contact__label">Nome</label>
+        <input class="contact__input" type="text" required>
+
+        <label class="contact__label">Email</label>
+        <input class="contact__input" type="email" required>
+
+        <label class="contact__label">Mensagem</label>
+        <textarea class="contact__textarea" required></textarea>
+
+        <button class="btn btn--primary" type="submit">
+          Enviar
+        </button>
+      </form>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p class="footer__text">
+      © 2024 Agência Criativa Web
+    </p>
+  </footer>
+
 </body>
 </html>
