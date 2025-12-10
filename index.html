@@ -14,24 +14,30 @@
   <!-- HEADER -->
   <header class="header">
     <nav class="nav">
-      <div class="nav__logo">CW</div>
+    <!-- LOGO / TÍTULO -->
+    <div class="nav__brand">
+      <span>Agência Criativa Web</span>
+    </div>
 
-      <button class="nav__toggle" aria-label="Abrir menu">
-        ☰
-      </button>
+    <!-- BOTÃO HAMBURGUER -->
+    <button
+      id="hamburger"
+      class="hamburger"
+      aria-label="Abrir menu"
+      aria-expanded="false"
+    >
+      ☰
+    </button>
 
-      <ul class="nav__menu">
-        <li class="nav__item">
-          <a class="nav__link" href="#servicos">Serviços</a>
-        </li>
-        <li class="nav__item">
-          <a class="nav__link" href="#depoimentos">Depoimentos</a>
-        </li>
-        <li class="nav__item">
-          <a class="nav__link" href="#contato">Contato</a>
-        </li>
-      </ul>
-    </nav>
+    <!-- MENU -->
+    <ul id="menu" class="nav__menu">
+      <li><a href="#home">Início</a></li>
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#servicos">Serviços</a></li>
+      <li><a href="#depoimentos">Depoimentos</a></li>
+      <li><a href="#contato">Contato</a></li>
+    </ul>
+  </nav>
 
     <h1 class="header__title">Bem-vindo à Agência Criativa Web</h1>
 

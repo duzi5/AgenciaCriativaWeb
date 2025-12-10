@@ -1,0 +1,29 @@
+@use './variaveis';
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: variaveis.$font-base;
+  background-color: variaveis.$bg-main;
+  color: variaveis.$text-light;
+  line-height: 1.6;
+}
+
+a {
+  color: variaveis.$accent;
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+ul {
+  list-style: none;
+}

@@ -1,6 +1,6 @@
-const toggle = document.querySelector('.hamburger');
-const menu = document.querySelector('#menu');
+const hamburger = document.getElementById('hamburger');
+const menu = document.getElementById('menu');
 
-toggle.addEventListener('click', () => {
+hamburger.addEventListener('click', () => {
   menu.classList.toggle('nav__menu--open');
 });

@@ -1,0 +1,19 @@
+@use 'variaveis';
+
+@mixin flex-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+@mixin respond-md {
+  @media (min-width: variaveis.$md) {
+    @content;
+  }
+}
+
+@mixin respond-lg {
+  @media (min-width: variaveis.$lg) {
+    @content;
+  }
+}

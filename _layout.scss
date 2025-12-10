@@ -1,0 +1,36 @@
+@use './variaveis';
+@use './mixins';
+
+.header {
+  padding: variaveis.$space-md;
+  text-align: center;
+}
+
+main {
+  padding: variaveis.$space-md;
+
+  @include mixins.respond-md {
+    max-width: 720px;
+    margin: auto;
+  }
+
+  @include mixins.respond-lg {
+    max-width: 960px;
+  }
+}
+
+section {
+  margin-bottom: variaveis.$space-xl;
+}
+
+picture {
+  @include mixins.flex-center;
+  margin-top: variaveis.$space-md;
+}
+
+footer {
+  background-color: variaveis.$bg-dark;
+  text-align: center;
+  padding: variaveis.$space-md;
+  font-size: 0.9rem;
+}
