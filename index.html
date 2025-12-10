@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agência Criativa Web</title>
+    <link rel="stylesheet" href="estilos.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <main>
+        <section id="home">
+            <header class="header">
+                 <nav class="nav">
+    <button id="hamburger" class="hamburger" aria-label="Abrir menu">
+      ☰
+    </button>
+
+    <ul id="menu">
+      <li><a href="#services">Serviços</a></li>
+      <li><a href="#portfolio">Portfólio</a></li>
+      <li><a href="#contact">Contato</a></li>
+    </ul>
+  </nav>
+  <h1>Bem-vindo à Agência Criativa Web</h1>
+
+  <picture>
+    <source media="(max-width: 480px)" srcset="cortada3.png">
+    <source media="(max-width: 768px)" srcset="cortada2.png">
+    <source media="(max-width: 1024px)" srcset="cortada1.png">
+    <img src="cortada1.png" alt="Logo CW">
+  </picture>
+
+ 
+</header>
+        <main>
+            <h2>Nós transformamos suas ideias em realidade digital</h2>
+            <p>Na Agência Criativa Web, oferecemos soluções inovadoras de design e desenvolvimento web para ajudar sua empresa a se destacar online.</p>
+            <a href="#contact" class="btn-primary">Entre em Contato</a>
+        </main>
+    </section>
+    <section id="sobre-nos">
+        <h2>Sobre Nós</h2>
+        <p>Somos uma equipe de profissionais apaixonados por criar experiências digitais únicas. Com anos de experiência no mercado, estamos prontos para levar seu projeto ao próximo nível.</p>
+    </section>
+    <section id="servicos">
+        <h2>Nossos Serviços</h2>
+        <ul>
+            <li>Design de Websites</li>
+            <li>Desenvolvimento Front-end e Back-end</li>
+            <li>Otimização para Motores de Busca (SEO)</li>
+            <li>Marketing Digital</li>
+            <li>Consultoria em UX/UI</li>
+        </ul>
+        </section>
+    <section id="depoimentos">
+        <h2>Depoimentos de Clientes</h2>
+        <blockquote>
+            <p>"A Agência Criativa Web transformou nossa presença online. O design do nosso site é incrível e recebemos muitos elogios dos nossos clientes!"</p>
+            <footer>- João Silva, CEO da Empresa X</footer>
+        </blockquote>
+        <blockquote>
+            <p>"Profissionais dedicados e criativos. Eles entenderam exatamente o que queríamos e entregaram um produto final que superou nossas expectativas."</p>
+            <footer>- Maria Oliveira, Fundadora da Startup Y</footer>
+        </blockquote>
+        </section> 
+    <section id="contato">
+        <h2>Contato</h2>
+        <form id="contact-form">
+            <label for="name">Nome:</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="message">Mensagem:</label>
+            <textarea id="message" name="message" required></textarea>
+
+            <button type="submit" class="btn-primary">Enviar</button>
+        </form> 
+        </section>
+    <footer>
+        <p>&copy; 2024 Agência Criativa Web. Todos os direitos reservados</p>
+    </footer>
+    </main>
+</body>
+</html>
